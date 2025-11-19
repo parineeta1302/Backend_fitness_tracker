@@ -1,0 +1,11 @@
+# NPM Demo
+
+# To create a new package.json:
+npm init -y
+
+# To install a package (e.g., lodash):
+npm install lodash
+
+# To use an installed package in your code:
+const _ = require('lodash');
+console.log(_.capitalize('kaizen'));
